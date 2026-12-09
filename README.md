@@ -92,6 +92,8 @@ erDiagram
 
 1. **Install dependencies:**
    ```bash
+   git clone <your-public-github-repo-url>
+   cd CargoTrace_UAS
    composer install
    ```
 
