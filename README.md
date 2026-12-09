@@ -115,7 +115,7 @@ erDiagram
 
 3. **Run database migrations and seeders:**
    ```bash
-   php artisan migrate --seed
+   php artisan migrate:fresh --seed
    ```
 
 4. **Start the local development server:**
