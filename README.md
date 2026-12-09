@@ -111,11 +111,6 @@ erDiagram
    DB_DATABASE=cargotrace
    DB_USERNAME=root
    DB_PASSWORD=
-
-   CARGOTRACE_MAIN_ROUTE="Southeast Asia -> Europe"
-   CARGOTRACE_DELAY_THRESHOLD_HOURS=12
-   CARGOTRACE_PRIMARY_EXCEPTION=CUSTOMS_HOLD
-   CARGOTRACE_PRIMARY_KPI="On-time delivery rate"
    ```
 
 3. **Run database migrations and seeders:**
